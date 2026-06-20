@@ -1,0 +1,10 @@
+{
+  "approve_min_score": 650,
+  "manual_review_min_score": 580,
+  "labels": {
+    "approve": "approve",
+    "manual_review": "manual_review",
+    "reject": "reject"
+  }
+}
+

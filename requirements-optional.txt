@@ -1,0 +1,7 @@
+shap
+xgboost
+lightgbm
+setuptools<81
+scorecardpy
+optbinning
+kaggle
